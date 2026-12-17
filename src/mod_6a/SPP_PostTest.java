@@ -1,8 +1,9 @@
+package mod_6a;
 public class SPP_PostTest {
 
     String nama, nim;
     int sks;
-    int biaya_1sks = 50000;
+    int biaya_1sks;
 
     public SPP_PostTest(String nilai_nama, String nilai_nim, int nilai_sks, int nilai_biaya) {
         this.nama = nilai_nama;
